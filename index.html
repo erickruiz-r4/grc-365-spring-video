@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Fixed-Width Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } @font-face {
+        font-family: Georgia;
+        src: url(Georgia.ttf);
+    } body {
+        background: whitesmoke;
+    } #page {
+        width: 1024px;
+        height: 1325px;
+        background: white;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        margin: 24px auto;
+    } #banner {
+        width: 1024px;
+        height: 250px;
+        width: 100%;
+    } h1 {
+        font: 48pt/1.4em 'Permanent Marker';
+        text-align: center;
+        margin: 54px 0 0 0;
+        color: black;
+        text-shadow: 2px 3px 6px purple;
+    } p {
+        font: 14pt/1.4em Georgia;
+        width: 768px;
+        margin: 24px auto;
+    } .float-left {
+        width: 300px;
+        float: left;
+        margin: 0 24px 0 0;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+    } ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 14pt/2.0em Georgia;
+        list-style: none;
+        float: left;
+        width: 50%;
+        height: 40px;
+        text-align: center;
+        background: rgba(169,225,245,0.80);
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: rgba(169,225,245,0.50);
+    } #arrow {
+        width: 75px;
+        height: 75px;
+        margin: -45px 0 0 24px;
+        display: block;
+    } video {
+        margin: 96px auto;
+        display: block;
+        box-shadow: 2px 3px 6px dimgray;
+    }
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <img id="banner" src="Wide-Room.jpg" />
+        <ul>
+            <!-- Local or Relative Link -->
+            <a href="page.html"> <li>Home</li></a>
+            <li>Through The Room</li>
+        </ul>
+
+        <h1>THROUGH THE ROOM</h1>
+        <p><img class="float-left" src="Room.jpg" />
+           <!-- Absolute or Global Link -->
+            <a href="https://www.throughtheroom.com/" target="_blank">Through The Room</a>, inspired by the world around, is the culmination of a lifelong journey. Born in the creative space of my own room, it grew out of cherished memories with family, adventures with friends and the joy of childhood. It's also been shaped by challenges and perseverance, making it more than just a business, it's a reflection of growth and passion.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+    <video width="640" height="360" controls poster="welcom.PNG">
+                <source src="video.MOV">
+            </video>
+        <a href="#banner">
+        <img id="arrow" src="arrow.png" />
+        </a>
+    </div>
+</body>
+</html>
